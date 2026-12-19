@@ -1,3 +1,28 @@
+/*
+Optimizeed approach :- 2 - pointer approach (i & j)
+time complexity O(n)
+
+cases :-
+
+1. pairSum > target => j--
+2. pairSum < target => i++
+3. pairSum = target ans => (i,j)
+
+
+
+psedocode :-
+
+i =0, j= n-1
+while (i,j){
+ps = arr[i] = arr[j]
+if (ps > tar)
+j--
+else if(ps < tar)
+i++
+else
+return(i,j)
+}
+*/
 #include<iostream>
 #include<vector>
 using namespace std;
