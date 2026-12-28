@@ -1,12 +1,10 @@
 # DSA Journey
 
-A personal, hands-on journey through **Data Structures and Algorithms using C++**. This repository contains lecture notes in code form, examples, and problem solutions, organized by topic.
+A hands-on journey through data structures and algorithms using C++. This repository contains topic-based examples, notes in code form, and problem solutions.
 
-The goal is to build a solid foundation, practice translating ideas into working programs, and gradually learn to analyze the time and space costs of different approaches.
+## What’s inside
 
-## What’s Inside
-
-The repository is organized into folders by lecture or topic. Each folder contains the C++ files for that part of the learning journey.
+Folders are organized by lecture or topic:
 
 | Folder | Topics |
 |---|---|
@@ -14,97 +12,51 @@ The repository is organized into folders by lecture or topic. Each folder contai
 | `Lecture-02-Operators` | Arithmetic, relational, and logical operators |
 | `Lecture-03-Condtional Statements and Loops` | Decisions, loops, and control flow |
 | `Lecture-04-Patterns` | Nested loops and pattern printing |
-| `Lecture-05-Functions` | Functions, parameters, return values, and reusable code |
-| `Lecture-06-Binary-Number-System` | Binary representation and number-system fundamentals |
+| `Lecture-05-Functions` | Functions, parameters, and return values |
+| `Lecture-06-Binary-Number-System` | Binary representation and number systems |
 | `Lecture-07-Bitwise-Operator` | Bitwise operations and related problems |
-| `Lecture-08-ARRAYS` | Array fundamentals and array problems |
+| `Lecture-08-ARRAYS` | Arrays and array problems |
 | `Lecture-09-VECTORS` | C++ vectors and dynamic sequences |
-| `Lecture-10-Subarray` | Subarrays and problems involving contiguous elements |
+| `Lecture-10-Subarray` | Subarrays and contiguous sequences |
 | `Lecture-11-Majority-Element` | Array problem solving, including pair sum |
 | `time_&_space_complexity` | Introduction to algorithm complexity |
 
-Folder names reflect the current repository structure and may be updated as the collection grows.
+Folder names reflect the current repository structure.
 
-## Getting Started
+## Getting started
 
-You’ll need:
+You’ll need a C++ compiler such as `g++`. Check that it is available:
 
-- A C++ compiler, such as `g++`
-- A terminal or a C++ editor
-
-Check whether `g++` is available:
-
-```bash
+```sh
 g++ --version
 ```
 
-If the command isn’t found, install a C++ compiler for your operating system before compiling the programs.
+Compile a source file from the repository root:
 
-## Compile and Run a Program
-
-Move to the repository’s root folder, then compile a source file with `g++`:
-
-```bash
-g++ -std=c++17 path/to/file.cpp -o program
-```
-
-Run the compiled program:
-
-```bash
-./program
-```
-
-For example, if `pair_sum.cpp` is inside `Lecture-11-Majority-Element`:
-
-```bash
+```sh
 g++ -std=c++17 "Lecture-11-Majority-Element/pair_sum.cpp" -o pair_sum
 ./pair_sum
 ```
 
-If you’re already inside a lecture folder, you can compile a file there directly:
-
-```bash
-g++ -std=c++17 pair_sum.cpp -o pair_sum
-./pair_sum
-```
-
-On Windows, run the compiled program from Command Prompt or PowerShell with:
+On Windows, run the compiled program from PowerShell or Command Prompt:
 
 ```powershell
 .\pair_sum.exe
 ```
 
-## Suggested Study Approach
+Replace the example path with the source file you want to compile.
 
-1. Start with the earlier lecture folders and move forward topic by topic.
-2. Read the code and run it to see how it behaves.
-3. Before looking at a solution, try writing your own version of the program.
-4. Test with different inputs, including small values, repeated values, and cases where no answer exists.
-5. For each problem, think about how many operations the approach uses and whether it needs extra memory.
-6. Revisit problems later and see if you can solve them more clearly or efficiently.
+## Suggested study approach
 
-## Example: Pair Sum
+1. Work through the topic folders in order.
+2. Read and run each example.
+3. Try writing your own solution before looking at an existing one.
+4. Test edge cases, then consider the time and extra memory your approach uses.
 
-The pair sum problem asks you to find two elements in an array whose values add up to a target.
-
-A straightforward approach checks every possible pair. For an array of `n` elements, this takes **O(n²)** time in the worst case and **O(1)** extra space, excluding the returned result. This is a useful starting point for understanding how nested loops affect runtime.
-
-## Learning Goals
+## Learning goals
 
 - Strengthen C++ fundamentals.
 - Understand common data structures and algorithms.
-- Practice solving problems one step at a time.
-- Learn to reason about time and space complexity.
-- Build consistency through regular coding practice.
+- Practise problem solving and complexity analysis.
 
-## Progress
-
-This repository is an ongoing learning project. Topics, examples, and solutions will be added as the journey continues. Some programs may show an early or basic approach; they are part of the learning process.
-
-## Language
-
-The code in this repository is primarily written in **C++**.
-
-## License
-
-No license has been specified for this repository. Until one is added, please ask the repository owner before reusing or redistributing its code.ff
+This is an ongoing learning repository; examples and coverage will grow over time.
